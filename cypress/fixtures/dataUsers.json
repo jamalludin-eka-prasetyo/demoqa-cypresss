@@ -1,0 +1,68 @@
+[
+  {
+    "testCase": "Data Valid (Normal)",
+    "data": {
+      "#firstName": "Johnnatan",
+      "#lastName": "Doel",
+      "#userEmail": "johnnatan.doel@gmail.com",
+      "#age": "29",
+      "#salary": "9000000",
+      "#department": "Accountant"
+    }
+  },
+  {
+    "testCase": "Data Valid (Normal)",
+    "data": {
+      "#firstName": "Budiono",
+      "#lastName": "Doel",
+      "#userEmail": "budiono.doel@gmail.com",
+      "#age": "32",
+      "#salary": "100000000",
+      "#department": "Consultant"
+    }
+  },
+  {
+    "testCase": "Negative - Email Format Salah",
+    "data": {
+      "#firstName": "Budi",
+      "#lastName": "Santoso",
+      "#userEmail": "budi_santo.com",
+      "#age": "30",
+      "#salary": "5000000",
+      "#department": "Finance"
+    }
+  },
+  {
+    "testCase": "Negative - Nama Terlalu Panjang (Boundary)",
+    "data": {
+      "#firstName": "JohnnatanDoelSimatupangAngkatanDuaPuluhLima",
+      "#lastName": "Doe",
+      "#userEmail": "long_name@test.com",
+      "#age": "25",
+      "#salary": "7500000",
+      "#department": "IT"
+    }
+  },
+  {
+    "testCase": "Negative - Umur di Luar Range (Non-Numeric)",
+    "data": {
+      "#firstName": "Siti",
+      "#lastName": "Aminah",
+      "#userEmail": "siti@test.com",
+      "#age": "abc",
+      "#salary": "8000000",
+      "#department": "HR"
+    }
+  },
+  {
+    "testCase": "Negative - Gaji Kosong (Mandatory Field)",
+    "data": {
+      "#firstName": "Andi",
+      "#lastName": "Wijaya",
+      "#userEmail": "andi@test.com",
+      "#age": "40",
+      "#salary": " ",
+      "#department": "Operation"
+    }
+  }
+]

@@ -1,0 +1,37 @@
+[
+    { 
+        "id": "#created", 
+        "status": "201", 
+        "statusText": "Created" 
+    },
+    { 
+        "id": "#no-content", 
+        "status": "204", 
+        "statusText": "No Content"
+    },
+    { 
+        "id": "#moved", 
+        "status": "301", 
+        "statusText": "Moved Permanently"
+    },
+    { 
+        "id": "#bad-request",
+        "status": "400", 
+        "statusText": "Bad Request"
+    },
+    { 
+        "id": "#unauthorized", 
+        "status": "401", 
+        "statusText": "Unauthorized" 
+    },
+    { 
+        "id": "#forbidden", 
+        "status": "403", 
+        "statusText": "Forbidden" 
+    },
+    { 
+        "id": "#invalid-url", 
+        "status": "404", 
+        "statusText": "Not Found" 
+    }
+]

@@ -1,0 +1,30 @@
+[
+    {
+        "data": {
+            "#firstName": "Cierra",
+            "#lastName": "Vega",
+            "#userEmail": "cierra@example.com",
+            "#age": "39",
+            "#salary": "10000",
+            "#department": "Insurance"
+        }
+    },{
+        "data": {
+            "#firstName": "Alden",
+            "#lastName": "Cantrell",
+            "#userEmail": "alden@example.com",
+            "#age": "45",
+            "#salary": "12000",
+            "#department": "Compliance"
+        }
+    },{
+        "data": {
+            "#firstName": "Kierra",
+            "#lastName": "Gentry",
+            "#userEmail": "kierra@example.com",
+            "#age": "29",
+            "#salary": "2000",
+            "#department": "Legal"
+        }
+    }
+]
